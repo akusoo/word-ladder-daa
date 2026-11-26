@@ -78,7 +78,7 @@ def play(rng):
 
     steps = len(chain) - 1
     print("\n  " + " -> ".join(w.upper() for w in chain))
-    print(f"\n🎉 Berhasil dalam {steps} langkah (optimal {optimal}), hint dipakai: {hints}.")
+    print(f"\n Berhasil dalam {steps} langkah (optimal {optimal}), hint dipakai: {hints}.")
     if steps == optimal and hints == 0:
         print("   Sempurna! Sama dengan BFS.")
 
